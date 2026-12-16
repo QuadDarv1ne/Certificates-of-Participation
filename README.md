@@ -211,11 +211,11 @@
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://school-maestro7it.ru/"><img src="<QR-codes/qr_6_Maestro7IT.png>" alt="QR-код школы Maestro7IT" width="180"></a><br>
+      <a href="https://school-maestro7it.ru/"><img src="QR-codes/qr_6_Maestro7IT.png" alt="QR-код школы Maestro7IT" width="180"></a><br>
       <a href="https://school-maestro7it.ru/"><sub>Школа Maestro7IT</sub></a>
     </td>
     <td align="center">
-      <a href="https://orcid.org/0009-0007-7605-539X"><img src="<QR-codes/qr_5_ORCID.png>" alt="QR-код профиля ORCID" width="180"></a><br>
+      <a href="https://orcid.org/0009-0007-7605-539X"><img src="QR-codes/qr_5_ORCID.png" alt="QR-код профиля ORCID" width="180"></a><br>
       <a href="https://orcid.org/0009-0007-7605-539X"><sub>ORCID</sub></a>
     </td>
   </tr>
