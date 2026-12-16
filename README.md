@@ -215,23 +215,19 @@
       <a href="https://school-maestro7it.ru/"><sub>Школа Maestro7IT</sub></a>
     </td>
     <td align="center">
-      <a href="https://github.com/QuadDarv1ne"><img src="QR-codes/qr_7_GitHub.png" alt="QR-код профиля GitHub" width="180"></a><br>
-      <a href="https://github.com/QuadDarv1ne"><sub>GitHub</sub></a>
-    </td>
-    <td align="center">
       <a href="https://vk.com/maestro7it"><img src="QR-codes/qr_1_VK.png" alt="QR-код сообщества VK" width="180"></a><br>
       <a href="https://vk.com/maestro7it"><sub>VK</sub></a>
     </td>
     <td align="center">
-      <a href="https://live.vkvideo.ru/quadd4rv1n7"><img src="QR-codes/qr_2_VKVideo.png" alt="QR-код канала VK Video" width="180"></a><br>
+      <a href="https://live.vkvideo.ru/quadd4rv1n7"><img src="QR-codes/qr_4_VK_Video.png" alt="QR-код канала VK Video" width="180"></a><br>
       <a href="https://live.vkvideo.ru/quadd4rv1n7"><sub>VK Video</sub></a>
+    </td>
+    <td align="center">
+      <a href="https://rutube.ru/channel/83050882/"><img src="QR-codes/qr_2_Rutube.png" alt="QR-код канала Rutube" width="180"></a><br>
+      <a href="https://rutube.ru/channel/83050882/"><sub>Rutube</sub></a>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <a href="https://rutube.ru/channel/83050882/"><img src="QR-codes/qr_3_Rutube.png" alt="QR-код канала Rutube" width="180"></a><br>
-      <a href="https://rutube.ru/channel/83050882/"><sub>Rutube</sub></a>
-    </td>
     <td align="center">
       <a href="https://stepik.org/users/150943726/teach"><img src="QR-codes/qr_4_Stepik.png" alt="QR-код профиля Stepik" width="180"></a><br>
       <a href="https://stepik.org/users/150943726/teach"><sub>Stepik</sub></a>
