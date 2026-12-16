@@ -184,12 +184,28 @@
 
 </details>
 
-##### 📑 Ссылки на социальные сети:
+## Контакты
 
-##### 🏷️1. [YouTube channel](https://www.youtube.com/channel/UCqA5pl9NkVDrirMDlNVmU7g "«Хижина программиста»")
+<p align="center">
+  <a href="https://school-maestro7it.ru/"><img src="https://img.shields.io/badge/%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0-241F44?style=for-the-badge&logo=googlescholar&logoColor=E6C9FF" alt="Сайт школы"></a>
+  <a href="mailto:maksimqwe42@mail.ru"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-241F44?style=for-the-badge&logo=gmail&logoColor=E6C9FF" alt="Почта автора"></a>
+  <a href="https://github.com/QuadDarv1ne"><img src="https://img.shields.io/badge/GitHub-241F44?style=for-the-badge&logo=github&logoColor=E6C9FF" alt="GitHub"></a>
+  <a href="https://vk.com/maestro7it"><img src="https://img.shields.io/badge/VK-241F44?style=for-the-badge&logo=vk&logoColor=E6C9FF" alt="VK"></a>
+  <a href="https://live.vkvideo.ru/quadd4rv1n7"><img src="https://img.shields.io/badge/VK_Video-241F44?style=for-the-badge&logo=vk&logoColor=E6C9FF" alt="VK Video"></a>
+  <a href="https://rutube.ru/channel/83050882/"><img src="https://img.shields.io/badge/Rutube-241F44?style=for-the-badge&logo=rutube&logoColor=E6C9FF" alt="Rutube"></a>
+  <a href="https://orcid.org/0009-0007-7605-539X"><img src="https://img.shields.io/badge/ORCID-241F44?style=for-the-badge&logo=orcid&logoColor=E6C9FF" alt="ORCID"></a>
+  <a href="https://stepik.org/users/150943726/teach"><img src="https://img.shields.io/badge/Stepik-241F44?style=for-the-badge&logo=stepik&logoColor=E6C9FF" alt="Stepik"></a>
+  <a href="https://worldchess.com/profile/1094367"><img src="https://img.shields.io/badge/Chess-241F44?style=for-the-badge&logo=chessdotcom&logoColor=E6C9FF" alt="Chess"></a>
+</p>
 
-##### 🏷️2. [Наука и Техника 𖤍](https://vk.com/science_geeks "Scientific, technological and educational community 𖤍")
-
-##### 🏷️3. [Courses by Stepik](https://stepik.org/users/150943726/teach "Professor: Dupley Maxim Igorevich")
+- [school-maestro7it.ru](https://school-maestro7it.ru/) — сайт школы Maestro7IT
+- [maksimqwe42@mail.ru](mailto:maksimqwe42@mail.ru) — почта автора
+- [github.com/QuadDarv1ne](https://github.com/QuadDarv1ne) — GitHub
+- [vk.com/maestro7it](https://vk.com/maestro7it) — VK
+- [live.vkvideo.ru/quadd4rv1n7](https://live.vkvideo.ru/quadd4rv1n7) — VK Video
+- [rutube.ru/channel/83050882](https://rutube.ru/channel/83050882/) — Rutube
+- [orcid.org/0009-0007-7605-539X](https://orcid.org/0009-0007-7605-539X) — ORCID
+- [stepik.org/users/150943726/teach](https://stepik.org/users/150943726/teach) — Stepik
+- [worldchess.com/profile/1094367](https://worldchess.com/profile/1094367) — Chess
 
 [![maestro7it_education](https://api.star-history.com/svg?repos=QuadDarv1ne/Certificates-of-Participation&type=Date)](https://star-history.com/#QuadDarv1ne/Certificates-of-Participation&Date)
